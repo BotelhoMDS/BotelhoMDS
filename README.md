@@ -1,8 +1,10 @@
 
 ###### Change Language:  [English](https://github.com/BotelhoMDS/BotelhoMDS/blob/main/README_EN.md)
 ## Olá! Eu sou Matheus Botelho, apaixonado por inovação, programação e tecnologia!
-- 🔭 Atualmente estou trabalhando na Enacom, como bolsista CNPq no projeto - “Gêmeos Digitais Inteligentes para Siderurgia 4.0”
-- 🌱 Atualmente estou estudando algoritmos e técnicas de otimização em python e concluindo a graduação em engenharia da computação (UNIFEI)
+- ⚙️ Engenheiro da Computação formado pela UNIFEI
+- 📜 Trabalhei anteriormente na Enacom, como bolsista CNPq no projeto - “Gêmeos Digitais Inteligentes para Siderurgia 4.0” e como Análista de Otimização
+- 🔭 Atualmente estou como pesquisador Capes e Embrapii
+- 🌱 Atualmente estou estudando IA e recuperação de informação no mestrado em ciência da computação (UFMG)
 - 👯 Sou voluntário no cardume.org 
 - ⚡ Maratonista de programação na ICPC e Maratona Mineira pela UNIFEI campus Itabira.
 
